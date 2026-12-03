@@ -25,7 +25,7 @@ A single-page task manager built with HTML, CSS, JavaScript, and Bootstrap 5. Th
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Shreya051104/Frontend-project.git
+   git clone https://github.com/Shreya051104/Advanced-todo-list.git
    ```
 2. Open `ToD0.html` in a modern browser.
 
